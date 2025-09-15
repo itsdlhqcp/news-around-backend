@@ -8,7 +8,7 @@ A full-stack chatbot application that uses Retrieval-Augmented Generation (RAG) 
 
 - **Intelligent Query Processing**: Natural language questions answered using retrieved news context
 - **Real-time Chat Interface**: Interactive chat with message history and session management
-- **News Article Ingestion**: Processes ~50 news articles from RSS feeds and web scraping
+- **News Article Ingestion**: Processes 50+ news articles from RSS feeds and web scraping
 - **Vector-based Search**: Semantic similarity search for relevant content retrieval
 - **Session Persistence**: Redis-powered chat history with session reset functionality
 
@@ -16,7 +16,7 @@ A full-stack chatbot application that uses Retrieval-Augmented Generation (RAG) 
 
 ### Backend
 - **Framework**: Node.js + Express
-- **Database**: Redis (in-memory sessions), MySQL (optional persistence)
+- **Database**: Redis (in-memory sessions)
 - **API**: RESTful endpoints for chat and session management
 
 ### Frontend  
@@ -26,7 +26,7 @@ A full-stack chatbot application that uses Retrieval-Augmented Generation (RAG) 
 
 ### AI/ML Pipeline
 - **Embeddings**: Jina Embeddings (free tier)
-- **Vector Store**: Qdrant/Chroma/FAISS
+- **Vector Store**: Chroma
 - **LLM**: Google Gemini (free trial)
 - **RAG Pipeline**: Custom implementation for document retrieval and generation
 
