@@ -14,6 +14,17 @@ A full-stack chatbot application that uses Retrieval-Augmented Generation (RAG) 
 
 ## 🛠️ Tech Stack
 
+### Backend Output
+
+<img width="1849" height="933" alt="Screenshot 2025-09-15 135544" src="https://github.com/user-attachments/assets/a0e04ce2-33a3-4c86-a1e3-0ea7454942c9" />
+<img width="1865" height="927" alt="Screenshot 2025-09-15 135602" src="https://github.com/user-attachments/assets/4b1d8336-33ad-4db2-8bce-53097135e451" />
+<img width="1867" height="940" alt="Screenshot 2025-09-15 135708" src="https://github.com/user-attachments/assets/1c952864-3e94-4511-b43b-3edce22ac120" />
+
+
+<img width="1907" height="1019" alt="Screenshot 2025-09-15 013753" src="https://github.com/user-attachments/assets/9b153789-eac1-4d24-83b8-3e160ca4a0ff" />
+<img width="1910" height="1019" alt="Screenshot 2025-09-15 014031" src="https://github.com/user-attachments/assets/128a7d7e-cefc-49cb-867a-2ac56bd75604" />
+
+
 ### Backend
 - **Framework**: Node.js + Express
 - **Database**: Redis (in-memory sessions)
